@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#21152f">
+<title>星河来信 · Our Little Universe</title>
+<style>
+:root{--bg:#170f27;--ink:#fff8ff;--muted:#d8c6df;--pink:#ffb8d5;--rose:#f28eb9;--gold:#ffe4b5;--glass:rgba(255,255,255,.09);--line:rgba(255,255,255,.16)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:radial-gradient(ellipse at 15% 5%,#59365f 0,transparent 35%),radial-gradient(ellipse at 90% 25%,#39264f 0,transparent 32%),linear-gradient(160deg,#170f27,#24152f 55%,#120e22);min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(2px 2px at 20% 30%,#fff 50%,transparent 60%),radial-gradient(1px 1px at 70% 18%,#fff 50%,transparent 60%),radial-gradient(2px 2px at 83% 68%,#ffd8e9 50%,transparent 60%),radial-gradient(1px 1px at 42% 82%,#fff 50%,transparent 60%);background-size:240px 220px,310px 280px,370px 330px,290px 260px;z-index:-1}
+a{color:inherit;text-decoration:none}button,input{font:inherit}.wrap{width:min(920px,calc(100% - 32px));margin:auto}.topbar{position:sticky;top:0;z-index:5;background:rgba(22,14,37,.78);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0}.brand{font-weight:750;letter-spacing:.08em;color:#ffe2ef}.navlinks{display:flex;gap:14px;overflow:auto;white-space:nowrap;font-size:12px;color:var(--muted)}.navlinks a{padding:7px 0}.hero{min-height:76vh;display:grid;place-items:center;text-align:center;padding:65px 0 50px;position:relative}.orb{width:150px;height:150px;border-radius:50%;margin:0 auto 28px;background:radial-gradient(circle at 35% 30%,#fff4f8,#ffc3dc 20%,#a66aab 54%,#39244d 75%);box-shadow:0 0 50px #e99bc766,0 0 110px #a66aab44;position:relative}.orb:after{content:"";position:absolute;width:190px;height:45px;border:1px solid #ffe3f3aa;border-radius:50%;left:-20px;top:52px;transform:rotate(-24deg)}.eyebrow{font-size:11px;letter-spacing:.35em;color:var(--gold);text-transform:uppercase}.hero h1{font-family:Georgia,"Songti SC",serif;font-size:clamp(38px,9vw,66px);font-weight:500;letter-spacing:.06em;margin:14px 0 12px}.hero p{color:var(--muted);line-height:1.9;margin:0 auto;max-width:560px;font-size:14px}.hero .hint{margin-top:36px;font-size:12px;color:#f7cde1;letter-spacing:.12em}.pill{display:inline-flex;border:1px solid #ffd5e855;border-radius:99px;padding:9px 16px;margin-top:22px;color:#ffe5f0;background:#ffffff0b;font-size:12px}
+section{padding:42px 0;scroll-margin-top:70px}.section-head{text-align:center;margin-bottom:24px}.section-head small{color:var(--gold);letter-spacing:.25em;font-size:10px}.section-head h2{font-family:Georgia,"Songti SC",serif;font-size:28px;font-weight:500;margin:8px 0}.section-head p{font-size:13px;color:var(--muted);margin:0}.panel{background:linear-gradient(135deg,rgba(255,255,255,.11),rgba(255,255,255,.045));border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 15px 45px #08051130;backdrop-filter:blur(10px)}
+.counter{text-align:center}.counter .number{font-size:clamp(34px,10vw,58px);font-weight:700;letter-spacing:.04em;color:#ffe1ee;font-variant-numeric:tabular-nums}.counter .unit{color:var(--muted);font-size:13px}.counter .date{margin-top:14px;color:var(--gold);font-size:12px}.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.stat{background:#ffffff0a;border:1px solid var(--line);border-radius:16px;padding:16px;text-align:center}.stat b{display:block;font-size:23px;color:#ffd5e7}.stat span{font-size:11px;color:var(--muted)}
+.timeline{position:relative;margin:10px 0 0 8px;padding-left:23px;border-left:1px solid #f5bdd877}.event{position:relative;padding:0 0 24px}.event:before{content:"";position:absolute;left:-29px;top:5px;width:11px;height:11px;border-radius:50%;background:var(--pink);box-shadow:0 0 14px #ffafd8}.event time{font-size:11px;color:var(--gold);letter-spacing:.08em}.event h3{margin:5px 0;font-size:16px}.event p{margin:0;color:var(--muted);font-size:13px;line-height:1.7}
+.letter{font-family:"Songti SC",Georgia,serif;font-size:16px;line-height:2.1;color:#fff0f6;white-space:pre-line}.sign{text-align:right;color:var(--gold);margin-top:20px;font-family:Georgia,serif}
+.photo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.photo{min-height:145px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(145deg,#69496f,#2e2142);display:grid;place-items:center;color:#f8d7e8;text-align:center;padding:10px;position:relative}.photo img{width:100%;height:100%;min-height:145px;object-fit:cover;position:absolute;inset:0}.photo span{z-index:1;font-size:12px;text-shadow:0 2px 8px #000}.controls{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}.btn{border:1px solid #ffd2e477;background:#ffffff12;color:#fff1f7;padding:10px 14px;border-radius:99px;font-size:12px;cursor:pointer}.btn.primary{background:linear-gradient(110deg,#d77eaa,#9463a7);border:0}.btn:active{transform:scale(.98)}input[type=file]{display:none}
+.quiz-item{border-bottom:1px solid var(--line);padding:14px 0}.quiz-item:last-child{border:0}.quiz-q{font-size:14px}.answer{display:none;color:var(--gold);font-size:13px;line-height:1.8;margin-top:9px}.answer.show{display:block}
+.surprise{text-align:center}.surprise .secret{display:none;color:#ffe4ef;font-family:Georgia,"Songti SC",serif;font-size:19px;line-height:1.9;margin-top:18px}.surprise .secret.show{display:block}
+.wish-form{display:flex;gap:8px}.wish-form input{min-width:0;flex:1;background:#ffffff0d;border:1px solid var(--line);border-radius:12px;padding:12px;color:white;outline:none}.wish-form input::placeholder{color:#bdaec7}.wishes{list-style:none;padding:0;margin:14px 0 0}.wishes li{display:flex;align-items:center;gap:9px;padding:11px 0;border-bottom:1px solid #ffffff15;color:#f9e9f2;font-size:13px}.wishes li button{margin-left:auto;background:none;border:0;color:#d8a9c5;font-size:18px}
+.music{text-align:center}.music p{font-size:12px;color:var(--muted);line-height:1.8}.music audio{width:100%;margin-top:12px;filter:sepia(.2) saturate(.8)}
+footer{text-align:center;padding:40px 0 55px;color:#cbb5d2;font-size:11px;line-height:2}.heart{color:#ffb6d5}
+@media(min-width:650px){.photo-grid{grid-template-columns:repeat(3,1fr)}.photo{min-height:190px}.photo img{min-height:190px}.hero{min-height:82vh}.grid2{max-width:620px;margin:auto}}
+@media(max-width:520px){.nav{align-items:flex-start;flex-direction:column}.navlinks{width:100%;padding-bottom:2px}.panel{padding:18px}.hero{min-height:68vh}.photo{min-height:125px}.photo img{min-height:125px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap nav"><a class="brand" href="#home">✦ OUR LITTLE UNIVERSE</a><nav class="navlinks"><a href="#days">纪念日</a><a href="#story">故事</a><a href="#photos">照片</a><a href="#letter">情书</a><a href="#surprise">惊喜</a><a href="#wishes">愿望</a></nav></div></header>
+<main>
+<section class="hero wrap" id="home"><div><div class="orb"></div><div class="eyebrow">A little universe made for two</div><h1>星河来信</h1><p>宇宙很大，时间很长。<br>而我想把许多普通的日子，都和你一起度过。</p><div class="pill">✧ 一份只属于我们的浪漫 ✧</div><div class="hint">SCROLL TO EXPLORE　↓</div></div></section>
+<section class="wrap" id="days"><div class="section-head"><small>OUR SPECIAL DAY</small><h2>相遇之后，都是纪念日</h2><p>把相爱的日子，认真地数给你看。</p></div><div class="panel counter"><div class="unit">我们已经一起走过</div><div class="number" id="daysCount">—</div><div class="unit">天</div><div class="date" id="startDateText">请在代码中设置你们的纪念日</div><div class="grid2" style="margin-top:22px"><div class="stat"><b id="weeksCount">—</b><span>个星期</span></div><div class="stat"><b id="monthsCount">—</b><span>个月（约）</span></div></div></div></section>
+<section class="wrap" id="story"><div class="section-head"><small>CHAPTERS OF US</small><h2>我们的故事</h2><p>每一个小小的瞬间，都是故事的一部分。</p></div><div class="panel"><div class="timeline" id="timeline"></div></div></section>
+<section class="wrap" id="photos"><div class="section-head"><small>MEMORIES IN FRAME</small><h2>把心动收藏起来</h2><p>放进那些舍不得忘记的瞬间。</p></div><div class="panel"><div class="photo-grid" id="photoGrid"><div class="photo"><span>✧ 第一张合照</span></div><div class="photo"><span>✧ 一起散步的日子</span></div><div class="photo"><span>✧ 最喜欢的一天</span></div><div class="photo"><span>✧ 不经意的可爱</span></div></div><div class="controls"><label class="btn primary" for="photoInput">＋ 选择照片</label><input id="photoInput" type="file" accept="image/*" multiple><button class="btn" id="clearPhotos">清除本次预览</button></div><p style="font-size:11px;color:var(--muted);line-height:1.7">提示：这里选择的照片只在当前手机、当前页面预览。要让对方也看到，请把照片上传到网站文件中，并替换代码里的示例图片位置。</p></div></section>
+<section class="wrap" id="letter"><div class="section-head"><small>A LETTER FOR YOU</small><h2>写给宝宝的一封信</h2><p>有些话，想慢慢说给你听。</p></div><div class="panel"><div class="letter" id="letterText">亲爱的宝宝：
+
+如果可以把时间折成一封信，我想把我们一起度过的每一天都放进去。
+
+谢谢你出现在我的生活里。和你在一起的时候，平凡的小事也会变得特别：一起走过的路、分享过的晚霞、那些没有什么特别却很开心的时刻。
+
+我不敢替未来写下所有答案，但我愿意认真对待每一个今天。希望我们可以继续分享快乐，也可以好好说出自己的感受；一起成长，一起收集更多值得纪念的瞬间。
+
+愿下一次抬头看星星的时候，你也在我身边。
+
+                      永远珍惜你的我</div><div class="sign">— To my favorite person ♡</div></div></section>
+<section class="wrap" id="surprise"><div class="section-head"><small>A SECRET JUST FOR YOU</small><h2>拆开一颗小小的星星</h2><p>点击按钮，看看藏在这里的话。</p></div><div class="panel surprise"><div style="font-size:42px">🎁</div><button class="btn primary" id="surpriseBtn">打开专属惊喜 ✨</button><div class="secret" id="secretText">如果今天有一点点不开心，希望你记得：<br>你值得被认真喜欢，也值得拥有很多很多快乐。<br>而我很珍惜，与你相遇的这件事。♡</div></div></section>
+<section class="wrap" id="quiz"><div class="section-head"><small>OUR LITTLE QUIZ</small><h2>只有我们懂的小问题</h2><p>点开答案，看看是不是记得一样多。</p></div><div class="panel" id="quizPanel"></div></section>
+<section class="wrap" id="wishes"><div class="section-head"><small>THE DAYS AHEAD</small><h2>未来愿望清单</h2><p>把想和你一起完成的小事，一件件收藏。</p></div><div class="panel"><form class="wish-form" id="wishForm"><input id="wishInput" maxlength="70" placeholder="例如：一起看一次海上日落" required><button class="btn primary" type="submit">添加</button></form><ul class="wishes" id="wishList"></ul><p style="font-size:11px;color:var(--muted)">愿望会保存在这台设备的浏览器中；换手机或清理浏览器数据后不会自动同步。</p></div></section>
+<section class="wrap" id="music"><div class="section-head"><small>OUR SOUNDTRACK</small><h2>给我们的背景音乐</h2><p>选一首你们喜欢的歌，让页面拥有自己的旋律。</p></div><div class="panel music"><div style="font-size:30px">♫</div><p>选择手机里的音频文件即可播放。<br>请使用你有权使用或分享的音乐。</p><label class="btn primary" for="musicInput">选择音乐文件</label><input id="musicInput" type="file" accept="audio/*"><audio id="audioPlayer" controls></audio><div id="musicName" style="font-size:11px;color:var(--gold);margin-top:8px">尚未选择音乐</div></div></section>
+</main>
+<footer>Made with <span class="heart">♥</span> for two<br>愿我们的故事，永远有下一页。<br><span style="opacity:.65">OUR LITTLE UNIVERSE · 星河来信</span></footer>
+<script>
+// ===================== 先修改这里的专属信息 =====================
+const CONFIG = {
+  // 把日期改成你们正式在一起的日期，格式必须是 YYYY-MM-DD
+  anniversary: "2025-01-01",
+  // 可以改成你们喜欢的称呼
+  coupleName: "宝宝",
+  // 编辑你们的故事时间线
+  timeline: [
+    {date:"第一次相遇", title:"故事的开场", text:"在这里写下你们第一次相遇的故事。"},
+    {date:"在一起的那一天", title:"从此有了专属的我们", text:"写下确定关系那天最难忘的瞬间。"},
+    {date:"某个普通的日子", title:"平凡也闪闪发光", text:"记录一次散步、一顿饭，或一句只有你们懂的话。"}
+  ],
+  // 把问题和答案改成你们自己的回忆
+  quiz: [
+    {q:"我们第一次一起去的地方是哪里？",a:"把你们的答案写在这里。"},
+    {q:"我最喜欢和你一起做什么？",a:"把你们的答案写在这里。"},
+    {q:"如果明天可以一起出发，你最想去哪里？",a:"把你们的答案写在这里。"}
+  ]
+};
+// ===================== 页面功能，不需要修改 =====================
+const $ = id => document.getElementById(id);
+function updateCounter(){
+  const start = new Date(CONFIG.anniversary+"T00:00:00");
+  if(Number.isNaN(start.getTime())) return;
+  const now = new Date(); const diff = Math.max(0,now-start);
+  const days = Math.floor(diff/86400000);
+  $("daysCount").textContent = days.toLocaleString("zh-CN");
+  $("weeksCount").textContent = Math.floor(days/7).toLocaleString("zh-CN");
+  $("monthsCount").textContent = Math.floor(days/30.4375).toLocaleString("zh-CN");
+  $("startDateText").textContent = `我们的纪念日：${CONFIG.anniversary}`;
+}
+updateCounter();
+$("timeline").innerHTML = CONFIG.timeline.map(e=>`<article class="event"><time>${escapeHTML(e.date)}</time><h3>${escapeHTML(e.title)}</h3><p>${escapeHTML(e.text)}</p></article>`).join("");
+$("quizPanel").innerHTML = CONFIG.quiz.map((q,i)=>`<div class="quiz-item"><div class="quiz-q">${i+1}. ${escapeHTML(q.q)}</div><button class="btn" type="button" data-answer="${i}">看看答案 ♡</button><div class="answer" id="answer${i}">${escapeHTML(q.a)}</div></div>`).join("");
+$("quizPanel").addEventListener("click",e=>{const b=e.target.closest("[data-answer]");if(b){$("answer"+b.dataset.answer).classList.toggle("show");b.textContent=$("answer"+b.dataset.answer).classList.contains("show")?"收起答案":"看看答案 ♡";}});
+$("surpriseBtn").addEventListener("click",()=>{$("secretText").classList.toggle("show");$("surpriseBtn").textContent=$("secretText").classList.contains("show")?"再读一遍也可以 ♡":"打开专属惊喜 ✨";});
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+const wishKey="little-universe-wishes-v1";
+function getWishes(){try{return JSON.parse(localStorage.getItem(wishKey)||"[]")}catch{return []}}
+function renderWishes(){const list=getWishes();$("wishList").innerHTML=list.map((w,i)=>`<li><span>♡</span><span>${escapeHTML(w)}</span><button type="button" aria-label="删除愿望" data-delete="${i}">×</button></li>`).join("")||'<li style="color:#cbb5d2">这里还空着，写下第一件想一起完成的事吧。</li>'}
+$("wishForm").addEventListener("submit",e=>{e.preventDefault();const v=$("wishInput").value.trim();if(!v)return;const list=getWishes();list.push(v);localStorage.setItem(wishKey,JSON.stringify(list));$("wishInput").value="";renderWishes()});
+$("wishList").addEventListener("click",e=>{const b=e.target.closest("[data-delete]");if(!b)return;const list=getWishes();list.splice(Number(b.dataset.delete),1);localStorage.setItem(wishKey,JSON.stringify(list));renderWishes()});
+renderWishes();
+let photoUrls=[];
+$("photoInput").addEventListener("change",e=>{const files=[...e.target.files].filter(f=>f.type.startsWith("image/"));const grid=$("photoGrid");files.forEach(file=>{const url=URL.createObjectURL(file);photoUrls.push(url);const card=document.createElement("div");card.className="photo";const img=document.createElement("img");img.src=url;img.alt="你选择的回忆照片";card.appendChild(img);grid.appendChild(card)});e.target.value=""});
+$("clearPhotos").addEventListener("click",()=>{photoUrls.forEach(URL.revokeObjectURL);photoUrls=[];$("photoGrid").innerHTML='<div class="photo"><span>✧ 第一张合照</span></div><div class="photo"><span>✧ 一起散步的日子</span></div><div class="photo"><span>✧ 最喜欢的一天</span></div><div class="photo"><span>✧ 不经意的可爱</span></div>'});
+let musicUrl=null;
+$("musicInput").addEventListener("change",e=>{const file=e.target.files[0];if(!file)return;if(musicUrl)URL.revokeObjectURL(musicUrl);musicUrl=URL.createObjectURL(file);$("audioPlayer").src=musicUrl;$("musicName").textContent=file.name;$("audioPlayer").load();e.target.value=""});
+</script>
+</body>
+</html>
