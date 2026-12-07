@@ -25,7 +25,7 @@ footer{text-align:center;padding:50px 20px 80px;color:#c9bfdc;font-size:13px}.mu
 </head>
 <body>
 <nav>
-<a href="#top">✦ 星河来信</a><a href="#anniversary">纪念日</a><a href="#story">故事</a><a href="#gallery">照片</a><a href="#diary">日记</a><a href="#letter">情书</a><a href="#surprise">惊喜</a><a href="#capsule">时间胶囊</a><a href="#wishes">愿望</a><a href="#quiz">问答</a>
+<a href="#top">✦ 星河来信</a><a href="#anniversary">纪念日</a><a href="#story">故事</a><a href="#gallery">照片</a><a href="#diary">日记</a><a href="#letter">情书</a><a href="#surprise">惊喜</a><a href="#capsule">时间胶囊</a><a href="#wishes">愿望</a><a href="#quiz">问答</a><button type="button" class="primary" style="flex-shrink:0;margin-left:6px;padding:6px 12px;font-size:12px" onclick="openEditor()">✦ 编辑台</button>
 </nav>
 <header class="hero" id="top"><div class="shoot"></div><div class="hero-inner">
 <div class="eyebrow">A LITTLE UNIVERSE MADE FOR TWO</div>
@@ -59,7 +59,7 @@ footer{text-align:center;padding:50px 20px 80px;color:#c9bfdc;font-size:13px}.mu
 <div class="card"><h3>专属问答</h3><label>问题</label><input id="quizQuestion" placeholder="例如：我们什么时候正式在一起？"><label>答案</label><input id="quizAnswer" placeholder="2026年1月19日"><button onclick="addQuiz()">添加问答</button><div id="quizEditor"></div></div>
 <div class="card"><h3>备份与发布</h3><p class="tiny">保存草稿只保存在当前手机浏览器。导出会生成包含当前文字、照片、日记和设置的完整 index.html。将它上传到现有 GitHub 仓库并替换旧文件，宝宝就能通过原网址看到更新。</p><div class="row"><button onclick="exportData()">导出数据备份</button><button onclick="importData()">导入数据备份</button><button class="primary" onclick="exportSite()">导出新版 index.html</button></div><input id="importFile" class="hidden" type="file" accept="application/json"><p class="tiny">重要：这是静态网站。没有云端账号系统；请妥善保管导出的备份。编辑入口不是安全密码锁，不要在公开页面放私密信息。</p></div>
 </div></section>
-<footer>Made with ♥ for two<br>愿我们的故事，永远有下一页。<br><button id="editorEntry" class="hidden" style="margin-top:16px" onclick="openEditor()">✦ 打开我的编辑台</button><p class="tiny">编辑入口：在你自己的手机上打开网址后，在网址末尾加上 #edit</p></footer>
+<footer>Made with ♥ for two<br>愿我们的故事，永远有下一页。<br><button id="editorEntry" style="margin-top:16px" onclick="openEditor()">✦ 打开我的编辑台</button><p class="tiny">编辑入口：点击页面顶部的「✦ 编辑台」即可打开。</p></footer>
 <div class="toast" id="toast"></div>
 <script>
 const DEFAULT={
@@ -74,7 +74,7 @@ events:[
 let data=structuredClone(DEFAULT);
 try{const embedded=document.getElementById("initial-data");if(embedded)data=Object.assign(data,JSON.parse(embedded.textContent));}catch(e){}
 try{const saved=localStorage.getItem("our_little_universe_draft");if(saved)data=Object.assign(data,JSON.parse(saved));}catch(e){}
-if(location.hash==="#edit")document.getElementById("editorEntry").classList.remove("hidden");
+
 function toast(s){const t=document.getElementById("toast");t.textContent=s;t.style.display="block";setTimeout(()=>t.style.display="none",2300)}
 function esc(s=""){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function save(){try{localStorage.setItem("our_little_universe_draft",JSON.stringify(data));toast("已保存在这台手机的浏览器里");}catch(e){toast("本机空间不足，请减少照片并导出备份")}}
