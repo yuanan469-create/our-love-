@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#17172f">
+<title>致我们之间的星河 · Our Little Universe</title>
+<style>
+:root{--ink:#f8f1ff;--muted:#c9bfdc;--pink:#ffc7e6;--lav:#c8b9ff;--glass:rgba(28,25,57,.68);--line:rgba(255,255,255,.18)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans SC",sans-serif;background:#111329;line-height:1.7}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 18% 8%,#594879 0,transparent 34%),radial-gradient(ellipse at 85% 22%,#344d79 0,transparent 34%),linear-gradient(160deg,#17152e,#202c4c 55%,#392b50)}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.45;background-image:radial-gradient(1px 1px at 8% 15%,white 99%,transparent),radial-gradient(2px 2px at 70% 22%,#ffe6fa 99%,transparent),radial-gradient(1px 1px at 42% 67%,white 99%,transparent),radial-gradient(1px 1px at 88% 78%,white 99%,transparent),radial-gradient(2px 2px at 22% 88%,#d8d1ff 99%,transparent);background-size:270px 230px}
+a{color:inherit}button,input,textarea,select{font:inherit}button{cursor:pointer;border:1px solid var(--line);color:var(--ink);background:rgba(255,255,255,.1);border-radius:999px;padding:10px 16px}button.primary{background:linear-gradient(110deg,#d88bb9,#8c85d8);border:0;color:#21182f;font-weight:700}
+nav{position:sticky;top:0;z-index:10;display:flex;gap:8px;overflow:auto;padding:10px 14px;background:rgba(14,17,39,.72);backdrop-filter:blur(16px);border-bottom:1px solid var(--line);white-space:nowrap}nav a{text-decoration:none;font-size:13px;color:#eee4ff;padding:6px 9px}
+.hero{min-height:82vh;display:grid;place-items:center;text-align:center;padding:70px 20px 55px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:90vw;height:90vw;max-width:680px;max-height:680px;border-radius:50%;background:radial-gradient(circle,rgba(255,199,230,.19),rgba(160,166,255,.08) 38%,transparent 70%);animation:breathe 7s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.12);opacity:.7}}.hero-inner{position:relative}.eyebrow{letter-spacing:.28em;font-size:11px;color:#e8d7ff}.hero h1{font-family:Georgia,"Noto Serif SC",serif;font-weight:400;font-size:clamp(42px,10vw,76px);letter-spacing:.12em;margin:20px 0;color:#fff0fa;text-shadow:0 0 32px #e7a9d7}.hero p{color:#e4d9f2}.date-line{font-family:Georgia,serif;letter-spacing:.2em;color:#ffd8ef;font-size:18px;margin:22px 0}.shoot{position:absolute;top:18%;left:-20%;width:42vw;height:2px;background:linear-gradient(90deg,transparent,#fff,transparent);transform:rotate(-24deg);opacity:.0;animation:shoot 9s 2s infinite}@keyframes shoot{0%,72%{opacity:0;transform:translate(0,0) rotate(-24deg)}76%{opacity:.9}88%{opacity:0;transform:translate(125vw,42vh) rotate(-24deg)}100%{opacity:0}}
+.wrap{width:min(920px,92%);margin:auto}.section{padding:58px 0}.section-head{text-align:center;margin-bottom:25px}.kicker{font-size:11px;letter-spacing:.25em;color:#d6c6f4}.section h2{font-family:Georgia,"Noto Serif SC",serif;font-weight:400;font-size:clamp(26px,6vw,38px);margin:8px 0;color:#ffe6f4}.sub{color:var(--muted);font-size:14px}.card{background:var(--glass);border:1px solid var(--line);border-radius:22px;padding:20px;backdrop-filter:blur(15px);box-shadow:0 18px 50px #080b1c44;margin:14px 0}.counter{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}.num{font:38px Georgia,serif;color:#ffe1f2}.unit{font-size:12px;color:var(--muted)}.timeline{border-left:1px solid #d9b8e8;margin:20px 0 8px 10px;padding-left:22px}.event{position:relative;padding:0 0 24px}.event:before{content:"";position:absolute;left:-28px;top:8px;width:10px;height:10px;border-radius:50%;background:#ffd5ed;box-shadow:0 0 14px #ffc5e8}.event time{color:#f6c7e4;font-family:Georgia,serif;letter-spacing:.12em}.event h3{margin:3px 0;font-size:18px}.event p{margin:0;color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.memory{min-height:145px;border-radius:18px;border:1px solid var(--line);padding:15px;background:linear-gradient(145deg,#ffffff16,#ffffff05);overflow:hidden}.memory img{width:100%;max-height:260px;object-fit:cover;border-radius:12px}.memory h3{margin:8px 0 2px}.memory p{color:var(--muted);font-size:14px;white-space:pre-wrap}.letter{font-family:"Noto Serif SC",serif;line-height:2;white-space:pre-wrap;color:#f4e8f6}.wish{display:flex;align-items:flex-start;gap:10px;padding:10px 0;border-bottom:1px solid #ffffff18}.wish input{margin-top:8px;accent-color:#e8a9d0}.wish.done span{text-decoration:line-through;opacity:.55}
+input,textarea,select{width:100%;border:1px solid var(--line);background:#171a38;color:white;border-radius:12px;padding:11px;margin:5px 0}textarea{min-height:100px;resize:vertical}.row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1}.tiny{font-size:12px;color:#c9bfdc}.pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:5px 10px;font-size:12px;color:#e8d8f4}
+footer{text-align:center;padding:50px 20px 80px;color:#c9bfdc;font-size:13px}.musicbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.musicbar strong{display:block}.musicbar small{color:var(--muted)}audio{width:100%;margin-top:10px}
+#editor{display:none;padding:18px 0 60px;background:rgba(8,10,28,.45);border-top:1px solid var(--line)}#editor.open{display:block}.editor-title{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.editor h3{color:#ffd9ef}.editor label{font-size:13px;color:#e9dff5;display:block;margin-top:12px}.editor .card{background:rgba(24,23,52,.94)}.hidden{display:none!important}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#f6d5eb;color:#21172e;padding:9px 16px;border-radius:99px;z-index:30;display:none;font-size:13px}
+@media(max-width:520px){.hero{min-height:74vh}.card{padding:16px}.counter .num{font-size:31px}nav{gap:3px}nav a{font-size:12px;padding:6px}}
+</style>
+<script type="application/json" id="initial-data">{"title":"致我们之间的星河","hero":"宇宙很大，时间很长。\\n而我想把许多普通的日子，都和你一起度过。","letter":"我最喜欢的老婆大人林瑾宝宝呀 很惊喜看到这个网站吧 我很爱你 很爱很爱你 我们未来还有很久很久的路要走 我不善于表达 但是我希望未来的生活里 我是你生命中最重要的 好不好","events":[{"date":"2026-01-19","title":"正式恋爱","desc":"从这一天开始，我们有了彼此。"},{"date":"2026-01-24","title":"第一次牵手、拥抱、看电影、吃饭","desc":"好多第一次，都发生在这一天。"},{"date":"2026-02-17","title":"第一次亲亲","desc":"又一个值得珍藏的瞬间。"}],"photos":[],"diaries":[],"wishes":["一起看一次海上日落","一起去看星星","一起旅行，留下新的照片"],"capsule":{"date":"2027-01-19","text":"一周年啦宝宝 我们又相爱了一年 我还要爱你好久 接下来的时间 我们好好高考 我们一起牵手走向有对方的未来好不好呀"},"quizzes":[{"q":"我们正式开始恋爱是哪一天？","a":"2026年1月19日"},{"q":"第一次亲亲是哪一天？","a":"2026年2月17日"}]}</script></head>
+<body>
+<nav>
+<a href="#top">✦ 星河来信</a><a href="#anniversary">纪念日</a><a href="#story">故事</a><a href="#gallery">照片</a><a href="#diary">日记</a><a href="#letter">情书</a><a href="#surprise">惊喜</a><a href="#capsule">时间胶囊</a><a href="#wishes">愿望</a><a href="#quiz">问答</a><button type="button" class="primary" style="flex-shrink:0;margin-left:6px;padding:6px 12px;font-size:12px" onclick="openEditor()">✦ 编辑台</button>
+</nav>
+<header class="hero" id="top"><div class="shoot"></div><div class="hero-inner">
+<div class="eyebrow">A LITTLE UNIVERSE MADE FOR TWO</div>
+<h1 id="siteTitle">致我们之间的星河</h1>
+<p id="heroLine">宇宙很大，时间很长。\n而我想把许多普通的日子，都和你一起度过。</p>
+<div class="date-line">2026.01.19 — ∞</div>
+<div class="pill" id="daysPill">我们已经一起走过 323 天</div>
+<p style="margin-top:28px">✧ 一份只属于我们的浪漫 ✧</p>
+</div></header>
+<main class="wrap">
+<section class="section" id="anniversary"><div class="section-head"><div class="kicker">OUR SPECIAL DAY</div><h2>相遇之后，都是纪念日</h2><div class="sub">把相爱的日子，认真地数给你看。</div></div>
+<div class="card"><div class="counter"><div><div class="num" id="days">323</div><div class="unit">一起走过的天数</div></div><div><div class="num" id="weeks">46</div><div class="unit">个星期（约）</div></div><div><div class="num" id="months">10</div><div class="unit">个月（约）</div></div></div></div></section>
+<section class="section" id="story"><div class="section-head"><div class="kicker">CHAPTERS OF US</div><h2>我们的故事</h2><div class="sub">每一个小小的瞬间，都是故事的一部分。</div></div><div class="card"><div class="timeline" id="timeline"><div class="event"><time>2026.01.19</time><h3>正式恋爱</h3><p>从这一天开始，我们有了彼此。</p></div><div class="event"><time>2026.01.24</time><h3>第一次牵手、拥抱、看电影、吃饭</h3><p>好多第一次，都发生在这一天。</p></div><div class="event"><time>2026.02.17</time><h3>第一次亲亲</h3><p>又一个值得珍藏的瞬间。</p></div></div></div></section>
+<section class="section" id="gallery"><div class="section-head"><div class="kicker">MEMORIES IN FRAME</div><h2>把心动收藏起来</h2><div class="sub">照片、日期和那些舍不得忘记的瞬间。</div></div><div class="grid" id="galleryGrid"><div class="card sub">这里会收藏你们的照片。打开编辑台，添加第一张回忆照片吧。</div></div></section>
+<section class="section" id="diary"><div class="section-head"><div class="kicker">LITTLE MOMENTS</div><h2>恋爱日记</h2><div class="sub">把平凡日子里的小小幸福，慢慢保存。</div></div><div id="diaryList"><div class="card sub">等你们慢慢写下日常的小故事。</div></div></section>
+<section class="section" id="letter"><div class="section-head"><div class="kicker">A LETTER FOR YOU</div><h2>写给宝宝的一封信</h2><div class="sub">有些话，想慢慢说给你听。</div></div><div class="card"><div class="letter" id="letterText">我最喜欢的老婆大人林瑾宝宝呀 很惊喜看到这个网站吧 我很爱你 很爱很爱你 我们未来还有很久很久的路要走 我不善于表达 但是我希望未来的生活里 我是你生命中最重要的 好不好</div><p class="tiny" style="text-align:right">— To my favorite person ♡</p></div></section>
+<section class="section" id="surprise"><div class="section-head"><div class="kicker">A SECRET JUST FOR YOU</div><h2>拆开一颗小小的星星</h2><div class="sub">如果今天有一点点不开心，希望你记得这句话。</div></div><div class="card" style="text-align:center"><div style="font-size:42px">🎁 ✨</div><button class="primary" onclick="document.getElementById('surpriseMessage').classList.toggle('hidden')">打开专属惊喜</button><p id="surpriseMessage" class="hidden" style="color:#ffe0f2;margin-top:18px">你值得被认真喜欢，也值得拥有很多很多快乐。<br>而我很珍惜，与你相遇的这件事。♡</p></div></section>
+<section class="section" id="capsule"><div class="section-head"><div class="kicker">A LETTER TO THE FUTURE</div><h2>留给未来的时间胶囊</h2><div class="sub">写给未来的我们，到了约定的日子再打开。</div></div><div class="card" id="capsuleView"><div style="font-size:28px">🔒 ✦</div><h3>这封信还在等待未来</h3><p class="sub">约定开启日期：2027-01-19</p><p class="tiny">到达日期后，这封信会在页面上自动显示。</p></div></section>
+<section class="section" id="wishes"><div class="section-head"><div class="kicker">THE DAYS AHEAD</div><h2>未来愿望清单</h2><div class="sub">把想和你一起完成的小事，一件件收藏。</div></div><div class="card"><div id="wishList"><label class="wish"><input type="checkbox" onchange="toggleWish(0,this.checked)"><span>一起看一次海上日落</span></label><label class="wish"><input type="checkbox" onchange="toggleWish(1,this.checked)"><span>一起去看星星</span></label><label class="wish"><input type="checkbox" onchange="toggleWish(2,this.checked)"><span>一起旅行，留下新的照片</span></label></div></div></section>
+<section class="section" id="quiz"><div class="section-head"><div class="kicker">OUR LITTLE QUIZ</div><h2>只有我们懂的小问题</h2><div class="sub">点开答案，看看是不是记得一样多。</div></div><div id="quizList"><div class="card"><strong>我们正式开始恋爱是哪一天？</strong><p><button onclick="this.nextElementSibling.classList.toggle('hidden')">揭晓答案</button> <span class="hidden">2026年1月19日</span></p></div><div class="card"><strong>第一次亲亲是哪一天？</strong><p><button onclick="this.nextElementSibling.classList.toggle('hidden')">揭晓答案</button> <span class="hidden">2026年2月17日</span></p></div></div></section>
+<section class="section" id="music"><div class="section-head"><div class="kicker">OUR SOUNDTRACK</div><h2>给我们的背景音乐</h2><div class="sub">《不分手的恋爱》 · 让页面拥有自己的旋律。</div></div><div class="card musicbar"><div style="font-size:30px">♫</div><div style="flex:1"><strong>不分手的恋爱</strong><small>点击下方官方音乐入口播放</small></div><a class="pill" href="https://y.qq.com/" target="_blank" rel="noopener">打开 QQ 音乐</a><a class="pill" href="https://music.163.com/" target="_blank" rel="noopener">打开网易云</a></div></section>
+</main>
+<section id="editor" class="open"><div class="wrap editor">
+<div class="editor-title"><div><div class="kicker">PRIVATE WORKSHOP</div><h2 style="margin:3px 0">只属于你的编辑台</h2><div class="tiny">在本机保存草稿；导出新版网页后，上传到 GitHub，宝宝就能看到更新。</div></div><button onclick="closeEditor()">收起编辑台</button></div>
+<div class="card"><h3>首页与情书</h3><label>网站标题</label><input id="eTitle"><label>首页文字</label><textarea id="eHero"></textarea><label>写给宝宝的信</label><textarea id="eLetter" rows="7"></textarea><button class="primary" onclick="saveText()">保存文字</button></div>
+<div class="card"><h3>故事时间线</h3><div id="eventEditor"><div class="row"><div><b>2026-01-19 · 正式恋爱</b><div class="tiny">从这一天开始，我们有了彼此。</div></div><button onclick="removeEvent(0)">删除</button></div><div class="row"><div><b>2026-01-24 · 第一次牵手、拥抱、看电影、吃饭</b><div class="tiny">好多第一次，都发生在这一天。</div></div><button onclick="removeEvent(1)">删除</button></div><div class="row"><div><b>2026-02-17 · 第一次亲亲</b><div class="tiny">又一个值得珍藏的瞬间。</div></div><button onclick="removeEvent(2)">删除</button></div></div><label>新增事件日期</label><input id="newEventDate" type="date"><label>事件标题</label><input id="newEventTitle" placeholder="例如：第一次一起旅行"><label>事件描述</label><input id="newEventDesc" placeholder="写下那一天的故事"><button onclick="addEvent()">添加到时间线</button></div>
+<div class="card"><h3>照片收藏馆</h3><label>选择照片（建议每张小于 1MB）</label><input id="photoFile" type="file" accept="image/*"><label>照片标题</label><input id="photoTitle" placeholder="例如：那天的晚霞"><label>日期与故事</label><textarea id="photoDesc"></textarea><button onclick="addPhoto()">添加照片</button><p class="tiny">照片会嵌入导出的网页；照片太多或太大可能让网页文件变大。</p><div id="photoEditor"></div></div>
+<div class="card"><h3>恋爱日记</h3><label>日期</label><input id="diaryDate" type="date"><label>日记标题</label><input id="diaryTitle" placeholder="今天的小小幸福"><label>内容</label><textarea id="diaryBody"></textarea><button onclick="addDiary()">保存日记</button><div id="diaryEditor"></div></div>
+<div class="card"><h3>未来愿望清单</h3><label>新增愿望</label><input id="newWish" placeholder="例如：一起看海上日落"><button onclick="addWish()">添加愿望</button></div>
+<div class="card"><h3>时间胶囊</h3><label>约定开启日期</label><input id="capsuleDate" type="date"><label>写给未来的我们</label><textarea id="capsuleText"></textarea><button onclick="saveCapsule()">保存时间胶囊</button></div>
+<div class="card"><h3>专属问答</h3><label>问题</label><input id="quizQuestion" placeholder="例如：我们什么时候正式在一起？"><label>答案</label><input id="quizAnswer" placeholder="2026年1月19日"><button onclick="addQuiz()">添加问答</button><div id="quizEditor"><div class="row"><span>我们正式开始恋爱是哪一天？</span><button onclick="removeQuiz(0)">删除</button></div><div class="row"><span>第一次亲亲是哪一天？</span><button onclick="removeQuiz(1)">删除</button></div></div></div>
+<div class="card"><h3>备份与发布</h3><p class="tiny">保存草稿只保存在当前手机浏览器。导出会生成包含当前文字、照片、日记和设置的完整 index.html。将它上传到现有 GitHub 仓库并替换旧文件，宝宝就能通过原网址看到更新。</p><div class="row"><button onclick="exportData()">导出数据备份</button><button onclick="importData()">导入数据备份</button><button class="primary" onclick="exportSite()">导出新版 index.html</button></div><input id="importFile" class="hidden" type="file" accept="application/json"><p class="tiny">重要：这是静态网站。没有云端账号系统；请妥善保管导出的备份。编辑入口不是安全密码锁，不要在公开页面放私密信息。</p></div>
+</div></section>
+<footer>Made with ♥ for two<br>愿我们的故事，永远有下一页。<br><button id="editorEntry" style="margin-top:16px" onclick="openEditor()">✦ 打开我的编辑台</button><p class="tiny">编辑入口：点击页面顶部的「✦ 编辑台」即可打开。</p></footer>
+<div class="toast" id="toast" style="display: none;">已保存在这台手机的浏览器里</div>
+<script>
+const DEFAULT={
+title:"致我们之间的星河",hero:"宇宙很大，时间很长。\\n而我想把许多普通的日子，都和你一起度过。",
+letter:"亲爱的宝宝：\\n\\n如果可以把时间折成一封信，我想把我们一起度过的每一天都放进去。\\n谢谢你出现在我的生活里。和你在一起的时候，平凡的小事也会变得特别：一起走过的路、分享过的晚霞、那些没有什么特别却很开心的时刻。\\n\\n我不敢替未来写下所有答案，但我愿意认真对待每一个今天。希望我们可以继续分享快乐，也可以好好说出自己的感受；一起成长，一起收集更多值得纪念的瞬间。\\n\\n愿下一次抬头看星星的时候，你也在我身边。\\n\\n永远珍惜你的我",
+events:[
+{date:"2026-01-19",title:"正式恋爱",desc:"从这一天开始，我们有了彼此。"},
+{date:"2026-01-24",title:"第一次牵手、拥抱、看电影、吃饭",desc:"好多第一次，都发生在这一天。"},
+{date:"2026-02-17",title:"第一次亲亲",desc:"又一个值得珍藏的瞬间。"}
+],photos:[],diaries:[],wishes:["一起看一次海上日落","一起去看星星","一起旅行，留下新的照片"],capsule:{date:"2027-01-19",text:""},quizzes:[{q:"我们正式开始恋爱是哪一天？",a:"2026年1月19日"},{q:"第一次亲亲是哪一天？",a:"2026年2月17日"}]
+};
+let data=structuredClone(DEFAULT);
+try{const embedded=document.getElementById("initial-data");if(embedded)data=Object.assign(data,JSON.parse(embedded.textContent));}catch(e){}
+try{const saved=localStorage.getItem("our_little_universe_draft");if(saved)data=Object.assign(data,JSON.parse(saved));}catch(e){}
+
+function toast(s){const t=document.getElementById("toast");t.textContent=s;t.style.display="block";setTimeout(()=>t.style.display="none",2300)}
+function esc(s=""){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function save(){try{localStorage.setItem("our_little_universe_draft",JSON.stringify(data));toast("已保存在这台手机的浏览器里");}catch(e){toast("本机空间不足，请减少照片并导出备份")}}
+function render(){
+document.title=data.title+" · Our Little Universe";document.getElementById("siteTitle").textContent=data.title;document.getElementById("heroLine").textContent=data.hero;document.getElementById("letterText").textContent=data.letter;
+const start=new Date("2026-01-19T00:00:00");const now=new Date();const days=Math.max(0,Math.floor((new Date(now.getFullYear(),now.getMonth(),now.getDate())-start)/86400000)+1);
+document.getElementById("days").textContent=days;document.getElementById("weeks").textContent=Math.floor(days/7);document.getElementById("months").textContent=Math.floor(days/30.4375);document.getElementById("daysPill").textContent="我们已经一起走过 "+days+" 天";
+document.getElementById("timeline").innerHTML=[...data.events].sort((a,b)=>a.date.localeCompare(b.date)).map(e=>`<div class="event"><time>${esc(e.date.replaceAll("-","."))}</time><h3>${esc(e.title)}</h3><p>${esc(e.desc)}</p></div>`).join("");
+document.getElementById("galleryGrid").innerHTML=data.photos.length?data.photos.map(p=>`<article class="memory">${p.src?`<img src="${p.src}" alt="">`:""}<h3>${esc(p.title)}</h3><p>${esc(p.desc)}</p><span class="tiny">${esc(p.date||"")}</span></article>`).join(""):'<div class="card sub">这里会收藏你们的照片。打开编辑台，添加第一张回忆照片吧。</div>';
+document.getElementById("diaryList").innerHTML=data.diaries.length?[...data.diaries].sort((a,b)=>b.date.localeCompare(a.date)).map(d=>`<div class="card"><span class="tiny">${esc(d.date)}</span><h3>${esc(d.title)}</h3><p style="white-space:pre-wrap">${esc(d.body)}</p></div>`).join(""):'<div class="card sub">等你们慢慢写下日常的小故事。</div>';
+const cap=data.capsule||{};const unlocked=cap.date&&new Date(cap.date+"T00:00:00")<=new Date();document.getElementById("capsuleView").innerHTML=cap.text?unlocked?`<span class="pill">时间胶囊已开启</span><p style="white-space:pre-wrap">${esc(cap.text)}</p>`:`<div style="font-size:28px">🔒 ✦</div><h3>这封信还在等待未来</h3><p class="sub">约定开启日期：${esc(cap.date)}</p><p class="tiny">到达日期后，这封信会在页面上自动显示。</p>`:'<p class="sub">未来的你们，会收到现在留下的一封信。</p>';
+document.getElementById("wishList").innerHTML=data.wishes.map((w,i)=>`<label class="wish"><input type="checkbox" onchange="toggleWish(${i},this.checked)"><span>${esc(w)}</span></label>`).join("")||'<p class="sub">还没有愿望，去编辑台添加一件想一起完成的小事吧。</p>';
+document.getElementById("quizList").innerHTML=data.quizzes.map((q,i)=>`<div class="card"><strong>${esc(q.q)}</strong><p><button onclick="this.nextElementSibling.classList.toggle('hidden')">揭晓答案</button> <span class="hidden">${esc(q.a)}</span></p></div>`).join("");
+}
+function toggleWish(i,v){const labels=document.querySelectorAll(".wish");if(labels[i])labels[i].classList.toggle("done",v)}
+function openEditor(){document.getElementById("editor").classList.add("open");fillEditor();document.getElementById("editor").scrollIntoView({behavior:"smooth"})}
+function closeEditor(){document.getElementById("editor").classList.remove("open")}
+function fillEditor(){
+eTitle.value=data.title;eHero.value=data.hero;eLetter.value=data.letter;capsuleDate.value=data.capsule.date||"";capsuleText.value=data.capsule.text||"";
+eventEditor.innerHTML=data.events.map((e,i)=>`<div class="row"><div><b>${esc(e.date)} · ${esc(e.title)}</b><div class="tiny">${esc(e.desc)}</div></div><button onclick="removeEvent(${i})">删除</button></div>`).join("");
+photoEditor.innerHTML=data.photos.map((p,i)=>`<div class="row"><span>${esc(p.title)}</span><button onclick="removePhoto(${i})">删除</button></div>`).join("");
+diaryEditor.innerHTML=data.diaries.map((d,i)=>`<div class="row"><span>${esc(d.date)} · ${esc(d.title)}</span><button onclick="removeDiary(${i})">删除</button></div>`).join("");
+quizEditor.innerHTML=data.quizzes.map((q,i)=>`<div class="row"><span>${esc(q.q)}</span><button onclick="removeQuiz(${i})">删除</button></div>`).join("");
+}
+function saveText(){data.title=eTitle.value;data.hero=eHero.value;data.letter=eLetter.value;save();render()}
+function addEvent(){if(!newEventDate.value||!newEventTitle.value)return toast("请填写日期和标题");data.events.push({date:newEventDate.value,title:newEventTitle.value,desc:newEventDesc.value});newEventTitle.value=newEventDesc.value="";save();render();fillEditor()}
+function removeEvent(i){data.events.splice(i,1);save();render();fillEditor()}
+function addPhoto(){const f=photoFile.files[0];if(!f)return toast("请先选择照片");if(f.size>1200000)return toast("单张照片请控制在约 1.2MB 内");const r=new FileReader();r.onload=()=>{data.photos.push({src:r.result,title:photoTitle.value||"我们的回忆",desc:photoDesc.value,date:new Date().toISOString().slice(0,10)});photoFile.value=photoTitle.value=photoDesc.value="";save();render();fillEditor()};r.readAsDataURL(f)}
+function removePhoto(i){data.photos.splice(i,1);save();render();fillEditor()}
+function addDiary(){if(!diaryDate.value||!diaryBody.value)return toast("请填写日期和日记内容");data.diaries.push({date:diaryDate.value,title:diaryTitle.value||"恋爱日记",body:diaryBody.value});diaryTitle.value=diaryBody.value="";save();render();fillEditor()}
+function removeDiary(i){data.diaries.splice(i,1);save();render();fillEditor()}
+function addWish(){if(!newWish.value.trim())return;data.wishes.push(newWish.value.trim());newWish.value="";save();render()}
+function saveCapsule(){data.capsule={date:capsuleDate.value,text:capsuleText.value};save();render()}
+function addQuiz(){if(!quizQuestion.value||!quizAnswer.value)return toast("请填写问题和答案");data.quizzes.push({q:quizQuestion.value,a:quizAnswer.value});quizQuestion.value=quizAnswer.value="";save();render();fillEditor()}
+function removeQuiz(i){data.quizzes.splice(i,1);save();render();fillEditor()}
+function download(name,content,type){const blob=new Blob([content],{type});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)}
+function exportData(){download("our-love-backup.json",JSON.stringify(data,null,2),"application/json")}
+function importData(){importFile.click()}
+importFile.onchange=()=>{const f=importFile.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{data=Object.assign({},DEFAULT,JSON.parse(r.result));save();render();fillEditor();toast("备份已导入")}catch(e){toast("文件格式不正确")}};r.readAsText(f)}
+function exportSite(){const payload=JSON.stringify(data).replace(/</g,"\\u003c");let source=document.documentElement.outerHTML;source=source.replace("</head>",'<script type="application/json" id="initial-data">'+payload+'</scr'+'ipt></head>');source=source.replace('id="editor"','id="editor"');download("index.html","<!doctype html>\n"+source,"text/html;charset=utf-8");toast("新版网页已导出，请上传到 GitHub")}
+render();
+</script>
+
+</body></html>
